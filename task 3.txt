@@ -1,0 +1,70 @@
+1.Get me the IP address of a particular domain (guvi.in).
+
+dhanu@DESKTOP-3UF45SP:~$ nslookup guvi.in
+Server:         10.255.255.254
+Address:        10.255.255.254#53
+
+Non-authoritative answer:
+Name:   guvi.in
+Address: 104.26.5.88
+Name:   guvi.in
+Address: 104.26.4.88
+Name:   guvi.in
+Address: 172.67.70.207
+Name:   guvi.in
+Address: 2606:4700:20::ac43:46cf
+Name:   guvi.in
+Address: 2606:4700:20::681a:458
+Name:   guvi.in
+Address: 2606:4700:20::681a:558
+
+How do I find my CPU/memory usage of my server?
+
+dhanu@DESKTOP-3UF45SP:~$ top
+top - 10:03:30 up 7 min,  1 user,  load average: 0.05, 0.07, 0.02
+Tasks:  25 total,   1 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.1 sy,  0.0 ni, 99.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   7601.2 total,   6379.7 free,    536.6 used,    840.6 buff/cache
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7064.6 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   21776  12236   9292 S   0.0   0.2   0:01.03 systemd
+      2 root      20   0    3120   1920   1920 S   0.0   0.0   0:00.02 init-systemd(Ub
+      7 root      20   0    3136   2044   1920 S   0.0   0.0   0:00.00 init
+     56 root      19  -1   50420  15016  14248 S   0.0   0.2   0:00.30 systemd-journal
+    104 root      20   0   25136   6400   4992 S   0.0   0.1   0:00.24 systemd-udevd
+    164 systemd+  20   0   21452  12672  10496 S   0.0   0.2   0:00.15 systemd-resolve
+    168 systemd+  20   0   91020   7552   6784 S   0.0   0.1   0:00.11 systemd-timesyn
+    180 root      20   0    4236   2560   2304 S   0.0   0.0   0:00.01 cron
+    181 message+  20   0    9624   4736   4352 S   0.0   0.1   0:00.10 dbus-daemon
+    197 root      20   0   17960   8448   7552 S   0.0   0.1   0:00.12 systemd-logind
+    199 root      20   0 1756096  12032  10368 S   0.0   0.2   0:00.15 wsl-pro-service
+    214 syslog    20   0  222508   5248   4352 S   0.0   0.1   0:00.09 rsyslogd
+    220 root      20   0    3160   1920   1792 S   0.0   0.0   0:00.01 agetty
+    223 root      20   0    3116   1792   1664 S   0.0   0.0   0:00.01 agetty
+    230 root      20   0  107004  22016  13056 S   0.0   0.3   0:00.17 unattended-upgr
+    333 root      20   0    3128    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    334 root      20   0    3144   1160   1024 S   0.0   0.0   0:00.03 Relay(336)
+    336 dhanu     20   0    6072   5248   3584 S   0.0   0.1   0:00.06 bash
+    337 root      20   0    6696   4096   3584 S   0.0   0.1   0:00.01 login
+    383 dhanu     20   0   20308  11136   9216 S   0.0   0.1   0:00.14 systemd
+    384 dhanu     20   0   21148   3520   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    410 dhanu     20   0    6072   5120   3584 S   0.0   0.1   0:00.03 bash
+    917 root      20   0  370076  20352  17536 S   0.0   0.3   0:00.05 packagekitd
+    922 polkitd   20   0  308164   7424   6656 S   0.0   0.1   0:00.06 polkitd
+   1104 dhanu     20   0    9276   5376   3328 R   0.0   0.1   0:00.01 top
+
+Test the connectivity between 2 nodes?
+
+dhanu@DESKTOP-3UF45SP:~$ ping 104.26.5.88
+PING 104.26.5.88 (104.26.5.88) 56(84) bytes of data.
+64 bytes from 104.26.5.88: icmp_seq=1 ttl=57 time=24.5 ms
+64 bytes from 104.26.5.88: icmp_seq=2 ttl=57 time=26.0 ms
+64 bytes from 104.26.5.88: icmp_seq=3 ttl=57 time=26.4 ms
+64 bytes from 104.26.5.88: icmp_seq=4 ttl=57 time=27.0 ms
+64 bytes from 104.26.5.88: icmp_seq=5 ttl=57 time=26.3 ms
+64 bytes from 104.26.5.88: icmp_seq=6 ttl=57 time=24.0 ms
+^C
+--- 104.26.5.88 ping statistics ---
+6 packets transmitted, 6 received, 0% packet loss, time 5008ms
+rtt min/avg/max/mdev = 23.973/25.699/26.988/1.076 ms
